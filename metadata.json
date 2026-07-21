@@ -1,0 +1,6 @@
+{
+  "name": "Learnieum Academy",
+  "description": "Global learning, innovation, and professional development platform dedicated to empowering students, professionals, entrepreneurs, and organizations with future-ready knowledge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
